@@ -1,0 +1,11 @@
+method,auroc_median,auroc_min,lead_median,lead_min,lead_max,false_alarm_rate,paths_alarm_over_200_early
+v1: fitted base + randomized wear,0.9856,0.6876,54.5,47,58,0.0,0
+v1 without temperature/drift variation,0.9892000000000001,0.9408,52.5,46,58,0.0,0
+v0: calibrated physics,0.8846,0.4852,60.0,31,1140,0.002882301363729642,2
+v0: no nuisance,0.9908,0.8148,54.0,40,58,0.0,0
+v0: uniform Coulomb fault,0.9748,0.936,48.0,46,54,0.0003762227238525207,0
+"v0: calibrated physics, gear 50",0.9224,0.8384,43.0,38,58,0.0,0
+"v0: calibrated physics, gear 150",0.99,0.9136,54.0,48,59,0.0,0
+healthy-only distance (no sim),0.9954,0.9488,1416.5,1330,1504,0.7339043676642132,8
+Coulomb change alone (no sim),0.9702,0.7688,56.0,40,59,0.0,0
+cycle length (no sim),0.983,0.9446,69.0,66,76,0.0007530124751712849,0

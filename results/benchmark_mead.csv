@@ -1,0 +1,7 @@
+,alarm_time_median,alarm_time_min,alarm_time_max,false_alarms_median,auroc_median,auroc_min,units_no_alarm,auroc_mead_split
+coulomb_change (rise),-56.0,-59.0,-40.0,0.0,0.9995398748741551,0.9365281173594132,0.0,0.9702
+cycle_extra_samples (rise),-69.0,-76.0,-66.0,0.0008143327875712126,0.9815355029585799,0.9541727791361043,0.0,0.983
+coulomb_change (either direction),-729.0,-1021.0,-40.0,0.16972169577021937,0.9826539570704513,0.8815810920945395,0.0,0.9726
+healthy distance (all features),-624.5,-982.0,-69.0,0.17251006759672083,1.0,0.9997066014669926,0.0,1.0
+"drift-robust distance, window 200",-69.0,-76.0,-66.0,0.007810879954475967,1.0,1.0,0.0,1.0
+sim-trained jointsim v1 (median of 5 seeds),-54.0,-58.0,-40.0,0.0,0.9997714382694354,0.8479054604726977,0.0,0.979
