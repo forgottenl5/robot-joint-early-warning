@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below, and cite the ME-AD and Sheffield AMRC datasets."
+title: "Robot Joint Early-Warning Benchmark"
+authors:
+  - alias: "forgottenl5"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/forgottenl5/robot-joint-early-warning"
+keywords: [robotics, predictive maintenance, anomaly detection, benchmark, early warning]

@@ -1,0 +1,12 @@
+{
+  "title": "Robot Joint Early-Warning Benchmark",
+  "description": "A benchmark that scores robot joint degradation detectors by how early they warn and how often they raise false alarms, alongside healthy-versus-faulty AUROC. Includes reproducible scripts for two public datasets (ME-AD, Mitsubishi RV-7FM lubricant loss; Sheffield AMRC accelerated wear test, KUKA KR16 L6), baseline detectors, results, and jointsim, a physics-grounded joint degradation simulator. No raw data is redistributed.",
+  "upload_type": "software",
+  "creators": [{"name": "forgottenl5"}],
+  "license": "MIT",
+  "keywords": ["robotics", "predictive maintenance", "anomaly detection", "fault detection", "benchmark", "industrial robot", "friction", "lubrication", "early warning", "false alarms"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.20817530", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.1109/CASE59546.2024.10711629", "relation": "references", "scheme": "doi"}
+  ]
+}
