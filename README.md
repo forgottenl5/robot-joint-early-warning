@@ -1,5 +1,7 @@
 # Robot Joint Early-Warning Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25072537.svg)](https://doi.org/10.5281/zenodo.25072537)
+
 **How early does a detector warn of robot joint failure, and how often does it cry wolf?**
 
 Public robot fault datasets are usually scored by one number: how well a detector separates healthy from faulty data (AUROC). This benchmark scores what an operator lives with:
@@ -117,4 +119,6 @@ The results are statistics computed from these datasets; no data is redistribute
 
 ## Cite
 
-forgottenl5 (2026). *Robot Joint Early-Warning Benchmark.* https://github.com/forgottenl5/robot-joint-early-warning
+forgottenl5 (2026). *Robot Joint Early-Warning Benchmark.* Zenodo. https://doi.org/10.5281/zenodo.25072537
+
+That DOI always resolves to the latest version; v1.0.0 specifically is https://doi.org/10.5281/zenodo.25072538.
