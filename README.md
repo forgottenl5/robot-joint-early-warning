@@ -1,6 +1,6 @@
 # Robot Joint Early-Warning Benchmark
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25072537.svg)](https://doi.org/10.5281/zenodo.25072537)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25072537.svg)](https://doi.org/10.5281/zenodo.25072537) [![Hugging Face dataset](https://img.shields.io/badge/%F0%9F%A4%97%20dataset-robot--joint--early--warning-yellow)](https://huggingface.co/datasets/forgottenl5/robot-joint-early-warning)
 
 **How early does a detector warn of robot joint failure, and how often does it cry wolf?**
 
@@ -122,3 +122,5 @@ The results are statistics computed from these datasets; no data is redistribute
 forgottenl5 (2026). *Robot Joint Early-Warning Benchmark.* Zenodo. https://doi.org/10.5281/zenodo.25072537
 
 That DOI always resolves to the latest version; v1.0.0 specifically is https://doi.org/10.5281/zenodo.25072538.
+
+The extracted feature tables and benchmark results are also on Hugging Face: https://huggingface.co/datasets/forgottenl5/robot-joint-early-warning
