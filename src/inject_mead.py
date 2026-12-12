@@ -24,6 +24,8 @@ Detectors
     detector for a known fault direction in Gaussian noise).
   - oracle matched filter: the same, using the true injected shape. Not a usable detector; an upper bound.
 
+The physics detector is then also scored on ME-AD's real failures, without injection.
+
 Usage:  python inject_mead.py [cache_folder]     (cache_folder holds the <op>.npz files that
                                                   run_benchmark_mead.py / sim2real_mead.py download)
 """
@@ -91,6 +93,24 @@ def main():
                                               false_alarms_median=("fa", "median"), auroc_median=("auroc", "median")).reset_index()
     R.to_csv("injection_mead_results.csv", index=False); S.to_csv("injection_mead_summary.csv", index=False)
     print(S.round(3).to_string(index=False))
+
+    # The same physics detector on ME-AD's real failures (no injection), against the simple detectors.
+    rows = []
+    for op in OPS:
+        z, idx, n, cyc = raw[op]; tau = cyc[:, :, 1]; tr = idx < 20; nr = z["nrows"][idx]; L = int(np.bincount(z["nrows"]).argmax())
+        base = np.median(tau[tr], 0); dq = np.median(cyc[tr, :, 0], 0); m, X = design(dq)
+        base_fc = np.linalg.lstsq(X, base[m], rcond=None)[0][0]; F = fits[op[-1]]
+        f_phys = feats(base[None] + (F["fc"] * np.sign(dq) + F["fv"] * dq)[None], base, dq, base_fc)[0]
+        u = dict(t=(idx - (n - 1)).astype(float), X=feats(tau, base, dq, base_fc), features=FE, calib=(idx >= 20) & (idx < 500),
+                 healthy=(idx >= 500) & (idx < n - 200), faulty=idx >= n - 50, t_ref=0.0)
+        ux = dict(u, X=(nr - L).astype(float)[:, None], features=["extra"])
+        for name, uu, det in [("physics matched filter", u, matched(f_phys, "p")), ("coulomb (rise)", u, B.single_feature("coulomb", +1)),
+                              ("drift-robust distance, window 200", u, B.drift_robust(window=200)),
+                              ("cycle time (extra samples)", ux, B.single_feature("extra", +1))]:
+            r = B.score_unit(uu, det(uu)); rows.append(dict(op=op, detector=name, alarm_cycles_before_end=r["alarm_time"],
+                                                           false_alarms=r["false_alarms"], auroc=r["auroc"]))
+    T = pd.DataFrame(rows); T.to_csv("physics_filter_real_mead.csv", index=False)
+    print(T.groupby("detector")[["alarm_cycles_before_end", "false_alarms", "auroc"]].median().round(4).to_string())
 
 
 if __name__ == "__main__":
