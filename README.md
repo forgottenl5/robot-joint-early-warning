@@ -123,4 +123,4 @@ forgottenl5 (2026). *Robot Joint Early-Warning Benchmark.* Zenodo. https://doi.o
 
 That DOI always resolves to the latest version; v1.0.0 specifically is https://doi.org/10.5281/zenodo.25072538.
 
-The extracted feature tables and benchmark results are also on Hugging Face: https://huggingface.co/datasets/forgottenl5/robot-joint-early-warning
+The extracted feature tables and benchmark results are also on Hugging Face (https://huggingface.co/datasets/forgottenl5/robot-joint-early-warning) and Kaggle (https://www.kaggle.com/datasets/forgottenl5/robot-joint-early-warning-benchmark).
