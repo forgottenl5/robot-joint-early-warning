@@ -60,6 +60,16 @@ Calibration: first 40 days. False alarms: day 40 to the first cool-down (9 Jan 2
 
 No detector gave a clean, unambiguous detection of the leak. Scoring only warm readings (joint above 39.5 °C, as the dataset README suggests) does not change that: see `results/benchmark_sheffield.csv`.
 
+### Graded fault injection on ME-AD (24 tests per size; delay in cycles after onset, median)
+
+| Final fault size | Physics matched filter | Coulomb (rise) | Healthy distance |
+|---|---|---|---|
+| 5% | 13/24 caught, 50 | 4/24, 117 | 6/24, 359 |
+| 10% | 19/24, 40 | 4/24, 90 | 9/24, 172 |
+| 20% | 22/24, 23 | 24/24, 76 | 22/24, 75 |
+
+False alarms on healthy cycles 500–799: physics 0.8%, Coulomb 0%, healthy distance 0.2%; no physics alarm before any onset. Full table: `results/injection_mead_summary.csv`; per test: `results/injection_mead_results.csv`.
+
 ## Findings
 
 1. **Healthy-versus-faulty separation hides false alarms.** Friction drifts 15–20% over a run with no fault. A detector that measures distance from early healthy data separates the test sets perfectly yet fires on 17% of healthy cycles. On ME-AD, subtracting a rolling baseline keeps the early warning and cuts false alarms to under 1%; on Sheffield it did not help.
@@ -68,6 +78,8 @@ No detector gave a clean, unambiguous detection of the leak. Scoring only warm r
 4. **Grease and oil fail in opposite directions at high speed.** Losing grease (ME-AD) raises friction at all speeds. Draining an oil bath (Sheffield) lowers full-speed motor current (1.5 → 1.3 A) and joint temperature (39 °C above the enclosure when healthy, 22 °C once drained, 15 °C after the crashes), because oil churning losses disappear. A detector that only looks for rising friction or heat would miss the oil case.
 5. **Real data is full of nuisance events.** Cold restarts, non-running recordings and sensor dropouts triggered every Sheffield detector first. A benchmark has to include them, not filter them out.
 6. **Single runs mislead.** One simulator setting moved from 0.77 to 0.92 median AUROC between two runs with only the random draws changed. Results here for anything random are over 5 seeds.
+7. **Knowing what a fault looks like beats watching for any change.** Known friction faults were added to real healthy ME-AD cycles (real fault shape, sizes 1–20% of baseline Coulomb friction, growing over 100 cycles; 8 paths × 3 onsets). A detector that looks only along the direction physics predicts for lubricant loss (friction scaled up at all speeds, fitted on each path's first 20 cycles) caught 19 of 24 faults of final size 10%, against 4 for the Coulomb feature and 9 for the healthy distance. It typically alarmed at 2.5–4.6% of baseline friction, at 0.8% false alarms and with no alarm before any fault. On the two path layouts where the physics shape matches the real fault poorly (similarity 0.50–0.56), it missed most faults. Cycle time cannot be tested this way, since injected torque does not change cycle duration.
+8. **Temperature compensation from oil physics did not remove Sheffield's cold-restart alarms.** Using the viscosity of the gear oil KUKA specifies (Castrol Optigear Synthetic RO 150) predicts cold-start current to within ~12%, but healthy current varies by only 1–2%, so cold restarts still stand out. The calibration stretch holds one cold reading: healthy cold behaviour cannot be learned from this dataset.
 
 ![Joint 3 friction change across the ME-AD run, the final 120 cycles, and the slowdown that precedes it](figures/mead_friction_onset.png)
 
@@ -81,7 +93,7 @@ Sheffield. (a) Joint 3 temperature above the enclosure after cold restarts, with
 
 `src/jointsim.py` is a physics-grounded degradation simulator for one joint: friction in speed, load, temperature and wear (Bittencourt & Axelsson 2014), a first-order thermal model fitted to Sheffield, and a lubricant-loss threshold model shaped on ME-AD. Every constant is traced to a paper or a fit; the rest are labelled as assumptions. Details: `docs/model-spec.md`.
 
-**Status, stated plainly:** a detector trained only on simulated cycles (v1: base friction fitted on each robot's own healthy cycles, unidentifiable wear shape randomized) matches simple detectors on ME-AD but does not beat them. Version 0, which borrowed a friction shape from a different gearbox through a guessed gear ratio, raised false alarms on some paths in every one of 5 runs. ME-AD's fault is large enough that almost any detector catches it; showing a simulator's value needs earlier, smaller faults.
+**Status, stated plainly:** a detector trained only on simulated cycles (v1: base friction fitted on each robot's own healthy cycles, unidentifiable wear shape randomized) matches simple detectors on ME-AD but does not beat them. Version 0, which borrowed a friction shape from a different gearbox through a guessed gear ratio, raised false alarms on some paths in every one of 5 runs. ME-AD's fault is large enough that almost any detector catches it. On smaller injected faults the simulator's physics does earn a place: it tells the detector which direction a lubricant fault moves the features (finding 7).
 
 ## Running it
 
@@ -91,6 +103,8 @@ Python 3.9+ with `pip install -r requirements.txt`. From `src/`:
 python run_benchmark_mead.py [cache_folder]        # ~2.3 GB download, ~5 min
 python run_benchmark_sheffield.py [cache_folder]   # reads ~160 GB over the network, ~30 min; resumable
 python sim2real_mead.py [cache_folder]             # simulator-trained detectors against ME-AD
+python inject_mead.py [cache_folder]               # graded fault injection into real healthy ME-AD cycles
+python viscosity_compensation_sheffield.py [cache_folder]   # negative result: oil-viscosity temperature compensation
 ```
 
 Both datasets are read with HTTP range requests, so only the needed parts are downloaded. To add a detector, write a function that takes a unit (see `benchmark.py`) and returns one score per reading.
@@ -103,7 +117,8 @@ Both datasets are read with HTTP range requests, so only the needed parts are do
 ## Repository
 
 ```
-src/        jointsim.py, benchmark.py, run_benchmark_*.py, sim2real_mead.py
+src/        jointsim.py, benchmark.py, run_benchmark_*.py, sim2real_mead.py, inject_mead.py,
+            viscosity_compensation_sheffield.py
 results/    benchmark and simulator results (CSV)
 figures/    the two figures above
 docs/       model-spec.md, calibration-map.md, literature-review.md

@@ -1,0 +1,601 @@
+op,onset,delta,detector,delay,early,fa,auroc
+1050,800,0.01,coulomb (rise),,False,0.0,0.16484707962535133
+1050,800,0.01,healthy distance (all features),,False,0.0,0.7745685952343222
+1050,800,0.01,"drift-robust distance, window 200",,False,0.0,0.5454090526192878
+1050,800,0.01,physics matched filter,,False,0.0033444816053511705,0.09120176148258118
+1050,800,0.01,oracle matched filter (true shape),106.0,False,0.0033444816053511705,0.3318376300052544
+1050,800,0.02,coulomb (rise),,False,0.0,0.2336883543649238
+1050,800,0.02,healthy distance (all features),,False,0.0,0.6996722241219693
+1050,800,0.02,"drift-robust distance, window 200",,False,0.0,0.5390537035338077
+1050,800,0.02,physics matched filter,,False,0.0033444816053511705,0.1878330928531514
+1050,800,0.02,oracle matched filter (true shape),83.0,False,0.0033444816053511705,0.6822575667853777
+1050,800,0.05,coulomb (rise),123.0,False,0.0,0.5410470479320094
+1050,800,0.05,healthy distance (all features),,False,0.0,0.5314723225381363
+1050,800,0.05,"drift-robust distance, window 200",,False,0.0,0.5327150351545884
+1050,800,0.05,physics matched filter,91.0,False,0.0033444816053511705,0.7785636243838564
+1050,800,0.05,oracle matched filter (true shape),59.0,False,0.0033444816053511705,0.9997080876404307
+1050,800,0.1,coulomb (rise),101.0,False,0.0,0.9312921709105163
+1050,800,0.1,healthy distance (all features),123.0,False,0.0,0.7862951317358777
+1050,800,0.1,"drift-robust distance, window 200",101.0,False,0.0,0.5603132636635835
+1050,800,0.1,physics matched filter,61.0,False,0.0033444816053511705,0.9994745577527753
+1050,800,0.1,oracle matched filter (true shape),15.0,False,0.0033444816053511705,1.0
+1050,800,0.2,coulomb (rise),51.0,False,0.0,1.0
+1050,800,0.2,healthy distance (all features),61.0,False,0.0,1.0
+1050,800,0.2,"drift-robust distance, window 200",51.0,False,0.0,0.60003002527127
+1050,800,0.2,physics matched filter,29.0,False,0.0033444816053511705,1.0
+1050,800,0.2,oracle matched filter (true shape),12.0,False,0.0033444816053511705,1.0
+1050,1000,0.01,coulomb (rise),,False,0.0,0.07045096289376893
+1050,1000,0.01,healthy distance (all features),308.0,False,0.0,0.8738438185472773
+1050,1000,0.01,"drift-robust distance, window 200",,False,0.0,0.5125480612849148
+1050,1000,0.01,physics matched filter,,False,0.0033444816053511705,0.01692257650188909
+1050,1000,0.01,oracle matched filter (true shape),,False,0.0033444816053511705,0.2226040250544208
+1050,1000,0.02,coulomb (rise),,False,0.0,0.1123195356091377
+1050,1000,0.02,healthy distance (all features),421.0,False,0.0,0.8236098716419653
+1050,1000,0.02,"drift-robust distance, window 200",,False,0.0,0.5207132669997248
+1050,1000,0.02,physics matched filter,,False,0.0033444816053511705,0.05924152828630764
+1050,1000,0.02,oracle matched filter (true shape),,False,0.0033444816053511705,0.589988240102086
+1050,1000,0.05,coulomb (rise),,False,0.0,0.3307283630388911
+1050,1000,0.05,healthy distance (all features),488.0,False,0.0,0.689021593174255
+1050,1000,0.05,"drift-robust distance, window 200",,False,0.0,0.5592206774034812
+1050,1000,0.05,physics matched filter,,False,0.0033444816053511705,0.5465683617044346
+1050,1000,0.05,oracle matched filter (true shape),40.0,False,0.0033444816053511705,0.9993994945746003
+1050,1000,0.1,coulomb (rise),,False,0.0,0.8258784476934753
+1050,1000,0.1,healthy distance (all features),,False,0.0,0.8134346408226925
+1050,1000,0.1,"drift-robust distance, window 200",132.0,False,0.0,0.6191377742933636
+1050,1000,0.1,physics matched filter,95.0,False,0.0033444816053511705,0.9935028649113004
+1050,1000,0.1,oracle matched filter (true shape),36.0,False,0.0033444816053511705,1.0
+1050,1000,0.2,coulomb (rise),57.0,False,0.0,0.9999666385874778
+1050,1000,0.2,healthy distance (all features),95.0,False,0.0,1.0
+1050,1000,0.2,"drift-robust distance, window 200",55.0,False,0.0,0.657461696928248
+1050,1000,0.2,physics matched filter,38.0,False,0.0033444816053511705,1.0
+1050,1000,0.2,oracle matched filter (true shape),18.0,False,0.0033444816053511705,1.0
+1050,1200,0.01,coulomb (rise),,False,0.0,0.017408026755852842
+1050,1200,0.01,healthy distance (all features),108.0,False,0.0,0.9709280936454849
+1050,1200,0.01,"drift-robust distance, window 200",,False,0.0,0.49046822742474916
+1050,1200,0.01,physics matched filter,,False,0.0033444816053511705,0.004933110367892977
+1050,1200,0.01,oracle matched filter (true shape),,False,0.0033444816053511705,0.3120986622073579
+1050,1200,0.02,coulomb (rise),,False,0.0,0.03159698996655518
+1050,1200,0.02,healthy distance (all features),221.0,False,0.0,0.9558277591973244
+1050,1200,0.02,"drift-robust distance, window 200",,False,0.0,0.4885033444816054
+1050,1200,0.02,physics matched filter,,False,0.0033444816053511705,0.01722408026755853
+1050,1200,0.02,oracle matched filter (true shape),421.0,False,0.0033444816053511705,0.6090886287625418
+1050,1200,0.05,coulomb (rise),,False,0.0,0.14865384615384616
+1050,1200,0.05,healthy distance (all features),288.0,False,0.0,0.8974080267558529
+1050,1200,0.05,"drift-robust distance, window 200",,False,0.0,0.5079765886287625
+1050,1200,0.05,physics matched filter,,False,0.0033444816053511705,0.30009197324414716
+1050,1200,0.05,oracle matched filter (true shape),56.0,False,0.0033444816053511705,0.9982107023411371
+1050,1200,0.1,coulomb (rise),,False,0.0,0.705309364548495
+1050,1200,0.1,healthy distance (all features),494.0,False,0.0,0.9009698996655519
+1050,1200,0.1,"drift-robust distance, window 200",74.0,False,0.0,0.5716973244147158
+1050,1200,0.1,physics matched filter,94.0,False,0.0033444816053511705,0.9820986622073579
+1050,1200,0.1,oracle matched filter (true shape),34.0,False,0.0033444816053511705,1.0
+1050,1200,0.2,coulomb (rise),70.0,False,0.0,0.9999247491638796
+1050,1200,0.2,healthy distance (all features),74.0,False,0.0,1.0
+1050,1200,0.2,"drift-robust distance, window 200",49.0,False,0.0,0.6054013377926422
+1050,1200,0.2,physics matched filter,48.0,False,0.0033444816053511705,1.0
+1050,1200,0.2,oracle matched filter (true shape),12.0,False,0.0033444816053511705,1.0
+1051,800,0.01,coulomb (rise),,False,0.0,0.13728179551122194
+1051,800,0.01,healthy distance (all features),278.0,False,0.0,0.8613300083125519
+1051,800,0.01,"drift-robust distance, window 200",,False,0.0033333333333333335,0.5190689941812137
+1051,800,0.01,physics matched filter,,False,0.0,0.029833748960931005
+1051,800,0.01,oracle matched filter (true shape),104.0,False,0.013333333333333334,0.4556525353283458
+1051,800,0.02,coulomb (rise),,False,0.0,0.20413965087281796
+1051,800,0.02,healthy distance (all features),484.0,False,0.0,0.811163757273483
+1051,800,0.02,"drift-robust distance, window 200",,False,0.0033333333333333335,0.5113965087281795
+1051,800,0.02,physics matched filter,,False,0.0,0.039941812136325854
+1051,800,0.02,oracle matched filter (true shape),89.0,False,0.013333333333333334,0.8074812967581048
+1051,800,0.05,coulomb (rise),121.0,False,0.0,0.5230756442227764
+1051,800,0.05,healthy distance (all features),,False,0.0,0.710423940149626
+1051,800,0.05,"drift-robust distance, window 200",,False,0.0033333333333333335,0.5111305070656692
+1051,800,0.05,physics matched filter,,False,0.0,0.08896093100581878
+1051,800,0.05,oracle matched filter (true shape),49.0,False,0.013333333333333334,0.9993266832917705
+1051,800,0.1,coulomb (rise),89.0,False,0.0,0.9354779717373234
+1051,800,0.1,healthy distance (all features),121.0,False,0.0,0.9246467165419784
+1051,800,0.1,"drift-robust distance, window 200",89.0,False,0.0033333333333333335,0.5514463840399002
+1051,800,0.1,physics matched filter,,False,0.0,0.2548545303408146
+1051,800,0.1,oracle matched filter (true shape),32.0,False,0.013333333333333334,1.0
+1051,800,0.2,coulomb (rise),49.0,False,0.0,1.0
+1051,800,0.2,healthy distance (all features),59.0,False,0.0,1.0
+1051,800,0.2,"drift-robust distance, window 200",49.0,False,0.0033333333333333335,0.5930756442227764
+1051,800,0.2,physics matched filter,89.0,False,0.0,0.7142975893599335
+1051,800,0.2,oracle matched filter (true shape),11.0,False,0.013333333333333334,1.0
+1051,1000,0.01,coulomb (rise),,False,0.0,0.054214463840399005
+1051,1000,0.01,healthy distance (all features),78.0,False,0.0,0.9374896093100582
+1051,1000,0.01,"drift-robust distance, window 200",,False,0.0033333333333333335,0.48569409808811304
+1051,1000,0.01,physics matched filter,,False,0.0,0.0026101413133832086
+1051,1000,0.01,oracle matched filter (true shape),,False,0.013333333333333334,0.35728179551122197
+1051,1000,0.02,coulomb (rise),,False,0.0,0.09272651704073151
+1051,1000,0.02,healthy distance (all features),284.0,False,0.0,0.9072568578553616
+1051,1000,0.02,"drift-robust distance, window 200",,False,0.0033333333333333335,0.49845386533665836
+1051,1000,0.02,physics matched filter,,False,0.0,0.0038071487946799666
+1051,1000,0.02,oracle matched filter (true shape),,False,0.013333333333333334,0.7449044056525354
+1051,1000,0.05,coulomb (rise),,False,0.0,0.3048462177888612
+1051,1000,0.05,healthy distance (all features),306.0,False,0.0,0.8334164588528679
+1051,1000,0.05,"drift-robust distance, window 200",,False,0.0033333333333333335,0.5497007481296758
+1051,1000,0.05,physics matched filter,,False,0.0,0.012427265170407315
+1051,1000,0.05,oracle matched filter (true shape),36.0,False,0.013333333333333334,0.9986118038237739
+1051,1000,0.1,coulomb (rise),,False,0.0,0.8146799667497922
+1051,1000,0.1,healthy distance (all features),423.0,False,0.0,0.9449376558603492
+1051,1000,0.1,"drift-robust distance, window 200",130.0,False,0.0033333333333333335,0.6216791354945969
+1051,1000,0.1,physics matched filter,,False,0.0,0.07192851205320033
+1051,1000,0.1,oracle matched filter (true shape),34.0,False,0.013333333333333334,1.0
+1051,1000,0.2,coulomb (rise),84.0,False,0.0,0.9998753117206982
+1051,1000,0.2,healthy distance (all features),82.0,False,0.0,1.0
+1051,1000,0.2,"drift-robust distance, window 200",53.0,False,0.0033333333333333335,0.6535827098919368
+1051,1000,0.2,physics matched filter,,False,0.0,0.48291770573566084
+1051,1000,0.2,oracle matched filter (true shape),20.0,False,0.013333333333333334,1.0
+1051,1200,0.01,coulomb (rise),,False,0.0,0.011371571072319201
+1051,1200,0.01,healthy distance (all features),,True,0.0,0.9917539484621779
+1051,1200,0.01,"drift-robust distance, window 200",,False,0.0033333333333333335,0.48
+1051,1200,0.01,physics matched filter,,False,0.0,0.0001911886949293433
+1051,1200,0.01,oracle matched filter (true shape),,False,0.013333333333333334,0.33452202826267663
+1051,1200,0.02,coulomb (rise),,False,0.0,0.021795511221945136
+1051,1200,0.02,healthy distance (all features),,True,0.0,0.9863009143807149
+1051,1200,0.02,"drift-robust distance, window 200",,False,0.0033333333333333335,0.4768079800498753
+1051,1200,0.02,physics matched filter,,False,0.0,0.00042394014962593516
+1051,1200,0.02,oracle matched filter (true shape),479.0,False,0.013333333333333334,0.662069825436409
+1051,1200,0.05,coulomb (rise),,False,0.0,0.11255195344970906
+1051,1200,0.05,healthy distance (all features),,True,0.0,0.9661679135494596
+1051,1200,0.05,"drift-robust distance, window 200",,False,0.0033333333333333335,0.5022610141313383
+1051,1200,0.05,physics matched filter,,False,0.0,0.0018370739817123857
+1051,1200,0.05,oracle matched filter (true shape),76.0,False,0.013333333333333334,0.996026600166251
+1051,1200,0.1,coulomb (rise),,False,0.0,0.6609476309226933
+1051,1200,0.1,healthy distance (all features),,True,0.0,0.9794679966749792
+1051,1200,0.1,"drift-robust distance, window 200",108.0,False,0.0033333333333333335,0.5679800498753117
+1051,1200,0.1,physics matched filter,,False,0.0,0.012435577722360765
+1051,1200,0.1,oracle matched filter (true shape),32.0,False,0.013333333333333334,1.0
+1051,1200,0.2,coulomb (rise),68.0,False,0.0,0.9994181213632585
+1051,1200,0.2,healthy distance (all features),,True,0.0,1.0
+1051,1200,0.2,"drift-robust distance, window 200",46.0,False,0.0033333333333333335,0.6003408146300915
+1051,1200,0.2,physics matched filter,,False,0.0,0.2720365752285952
+1051,1200,0.2,oracle matched filter (true shape),18.0,False,0.013333333333333334,1.0
+1052,800,0.01,coulomb (rise),,False,0.0,0.13464671654197838
+1052,800,0.01,healthy distance (all features),496.0,False,0.0,0.8347880299251871
+1052,800,0.01,"drift-robust distance, window 200",,False,0.0,0.5551704073150457
+1052,800,0.01,physics matched filter,,False,0.03,0.10251870324189526
+1052,800,0.01,oracle matched filter (true shape),80.0,False,0.05333333333333334,0.21039900249376559
+1052,800,0.02,coulomb (rise),,False,0.0,0.216450540315877
+1052,800,0.02,healthy distance (all features),,False,0.0,0.7524688279301746
+1052,800,0.02,"drift-robust distance, window 200",,False,0.0,0.5427348295926849
+1052,800,0.02,physics matched filter,95.0,False,0.03,0.28470490440565255
+1052,800,0.02,oracle matched filter (true shape),72.0,False,0.05333333333333334,0.5096009975062344
+1052,800,0.05,coulomb (rise),113.0,False,0.0,0.5975893599334996
+1052,800,0.05,healthy distance (all features),,False,0.0,0.5399750623441396
+1052,800,0.05,"drift-robust distance, window 200",113.0,False,0.0,0.5276974231088944
+1052,800,0.05,physics matched filter,50.0,False,0.03,0.9597007481296758
+1052,800,0.05,oracle matched filter (true shape),32.0,False,0.05333333333333334,0.9915128844555279
+1052,800,0.1,coulomb (rise),90.0,False,0.0,0.9640980881130508
+1052,800,0.1,healthy distance (all features),113.0,False,0.0,0.8560515378221114
+1052,800,0.1,"drift-robust distance, window 200",80.0,False,0.0,0.5539567747298421
+1052,800,0.1,physics matched filter,29.0,False,0.03,0.9999750623441397
+1052,800,0.1,oracle matched filter (true shape),25.0,False,0.05333333333333334,1.0
+1052,800,0.2,coulomb (rise),41.0,False,0.0,1.0
+1052,800,0.2,healthy distance (all features),62.0,False,0.0,1.0
+1052,800,0.2,"drift-robust distance, window 200",41.0,False,0.0,0.5952285951787198
+1052,800,0.2,physics matched filter,16.0,False,0.03,1.0
+1052,800,0.2,oracle matched filter (true shape),6.0,False,0.05333333333333334,1.0
+1052,1000,0.01,coulomb (rise),,False,0.0,0.059002493765586035
+1052,1000,0.01,healthy distance (all features),296.0,False,0.0,0.9154696591853699
+1052,1000,0.01,"drift-robust distance, window 200",,False,0.0,0.5254114713216957
+1052,1000,0.01,physics matched filter,,False,0.03,0.024422277639235244
+1052,1000,0.01,oracle matched filter (true shape),,False,0.05333333333333334,0.11053200332502078
+1052,1000,0.02,coulomb (rise),,False,0.0,0.10669991687448047
+1052,1000,0.02,healthy distance (all features),409.0,False,0.0,0.8672901080631754
+1052,1000,0.02,"drift-robust distance, window 200",,False,0.0,0.5385536159600998
+1052,1000,0.02,physics matched filter,,False,0.03,0.1113549459684123
+1052,1000,0.02,oracle matched filter (true shape),,False,0.05333333333333334,0.3745968412302577
+1052,1000,0.05,coulomb (rise),,False,0.0,0.37191188694929345
+1052,1000,0.05,healthy distance (all features),479.0,False,0.0,0.7223441396508729
+1052,1000,0.05,"drift-robust distance, window 200",,False,0.0,0.5918620116375727
+1052,1000,0.05,physics matched filter,136.0,False,0.03,0.8880133000831255
+1052,1000,0.05,oracle matched filter (true shape),85.0,False,0.05333333333333334,0.9857938487115544
+1052,1000,0.1,coulomb (rise),,False,0.0,0.8966251039068994
+1052,1000,0.1,healthy distance (all features),,False,0.0,0.868354114713217
+1052,1000,0.1,"drift-robust distance, window 200",121.0,False,0.0,0.6468412302576891
+1052,1000,0.1,physics matched filter,46.0,False,0.03,0.9998171238570241
+1052,1000,0.1,oracle matched filter (true shape),25.0,False,0.05333333333333334,1.0
+1052,1000,0.2,coulomb (rise),81.0,False,0.0,1.0
+1052,1000,0.2,healthy distance (all features),85.0,False,0.0,1.0
+1052,1000,0.2,"drift-robust distance, window 200",44.0,False,0.0,0.6656026600166252
+1052,1000,0.2,physics matched filter,22.0,False,0.03,1.0
+1052,1000,0.2,oracle matched filter (true shape),16.0,False,0.05333333333333334,1.0
+1052,1200,0.01,coulomb (rise),,False,0.0,0.015841666666666667
+1052,1200,0.01,healthy distance (all features),96.0,False,0.0,0.9866583333333333
+1052,1200,0.01,"drift-robust distance, window 200",,False,0.0,0.523475
+1052,1200,0.01,physics matched filter,,False,0.03,0.002116666666666667
+1052,1200,0.01,oracle matched filter (true shape),,False,0.05333333333333334,0.034183333333333336
+1052,1200,0.02,coulomb (rise),,False,0.0,0.030241666666666667
+1052,1200,0.02,healthy distance (all features),209.0,False,0.0,0.977275
+1052,1200,0.02,"drift-robust distance, window 200",,False,0.0,0.517375
+1052,1200,0.02,physics matched filter,,False,0.03,0.02185
+1052,1200,0.02,oracle matched filter (true shape),,False,0.05333333333333334,0.18016666666666667
+1052,1200,0.05,coulomb (rise),,False,0.0,0.17591666666666667
+1052,1200,0.05,healthy distance (all features),279.0,False,0.0,0.927975
+1052,1200,0.05,"drift-robust distance, window 200",,False,0.0,0.538325
+1052,1200,0.05,physics matched filter,161.0,False,0.03,0.63465
+1052,1200,0.05,oracle matched filter (true shape),66.0,False,0.05333333333333334,0.9581833333333334
+1052,1200,0.1,coulomb (rise),,False,0.0,0.8240166666666666
+1052,1200,0.1,healthy distance (all features),487.0,False,0.0,0.918925
+1052,1200,0.1,"drift-robust distance, window 200",156.0,False,0.0,0.6027416666666666
+1052,1200,0.1,physics matched filter,47.0,False,0.03,0.998675
+1052,1200,0.1,oracle matched filter (true shape),31.0,False,0.05333333333333334,1.0
+1052,1200,0.2,coulomb (rise),61.0,False,0.0,1.0
+1052,1200,0.2,healthy distance (all features),89.0,False,0.0,1.0
+1052,1200,0.2,"drift-robust distance, window 200",38.0,False,0.0,0.62405
+1052,1200,0.2,physics matched filter,24.0,False,0.03,1.0
+1052,1200,0.2,oracle matched filter (true shape),14.0,False,0.05333333333333334,1.0
+1053,800,0.01,coulomb (rise),,False,0.0,0.11855361596009975
+1053,800,0.01,healthy distance (all features),295.0,False,0.0,0.8611471321695761
+1053,800,0.01,"drift-robust distance, window 200",,False,0.01,0.5313798836242727
+1053,800,0.01,physics matched filter,,False,0.0,0.031072319201995012
+1053,800,0.01,oracle matched filter (true shape),91.0,False,0.01,0.5501413133832086
+1053,800,0.02,coulomb (rise),,False,0.0,0.183715710723192
+1053,800,0.02,healthy distance (all features),496.0,False,0.0,0.8031088944305902
+1053,800,0.02,"drift-robust distance, window 200",,False,0.01,0.523640897755611
+1053,800,0.02,physics matched filter,,False,0.0,0.04926849542809643
+1053,800,0.02,oracle matched filter (true shape),72.0,False,0.01,0.8990357439733998
+1053,800,0.05,coulomb (rise),113.0,False,0.0,0.5092269326683292
+1053,800,0.05,healthy distance (all features),,False,0.0,0.708021612635079
+1053,800,0.05,"drift-robust distance, window 200",113.0,False,0.01,0.5272984206151289
+1053,800,0.05,physics matched filter,,False,0.0,0.16832917705735662
+1053,800,0.05,oracle matched filter (true shape),36.0,False,0.01,1.0
+1053,800,0.1,coulomb (rise),90.0,False,0.0,0.9328512053200333
+1053,800,0.1,healthy distance (all features),113.0,False,0.0,0.9580382377389859
+1053,800,0.1,"drift-robust distance, window 200",80.0,False,0.01,0.5753117206982543
+1053,800,0.1,physics matched filter,80.0,False,0.0,0.6087780548628429
+1053,800,0.1,oracle matched filter (true shape),18.0,False,0.01,1.0
+1053,800,0.2,coulomb (rise),50.0,False,0.0,1.0
+1053,800,0.2,healthy distance (all features),62.0,False,0.0,1.0
+1053,800,0.2,"drift-robust distance, window 200",41.0,False,0.01,0.61214463840399
+1053,800,0.2,physics matched filter,50.0,False,0.0,0.998354114713217
+1053,800,0.2,oracle matched filter (true shape),10.0,False,0.01,1.0
+1053,1000,0.01,coulomb (rise),,False,0.0,0.04965087281795511
+1053,1000,0.01,healthy distance (all features),95.0,False,0.0,0.927597672485453
+1053,1000,0.01,"drift-robust distance, window 200",,False,0.01,0.4996176226101413
+1053,1000,0.01,physics matched filter,,False,0.0,0.003541147132169576
+1053,1000,0.01,oracle matched filter (true shape),,False,0.01,0.4385453034081463
+1053,1000,0.02,coulomb (rise),,False,0.0,0.08701579384871155
+1053,1000,0.02,healthy distance (all features),296.0,False,0.0,0.8926932668329177
+1053,1000,0.02,"drift-robust distance, window 200",,False,0.01,0.5146799667497922
+1053,1000,0.02,physics matched filter,,False,0.0,0.006508728179551122
+1053,1000,0.02,oracle matched filter (true shape),162.0,False,0.01,0.8271072319201995
+1053,1000,0.05,coulomb (rise),,False,0.0,0.3036658354114713
+1053,1000,0.05,healthy distance (all features),411.0,False,0.0,0.8221778886118039
+1053,1000,0.05,"drift-robust distance, window 200",,False,0.01,0.5766417290108063
+1053,1000,0.05,physics matched filter,,False,0.0,0.0370573566084788
+1053,1000,0.05,oracle matched filter (true shape),65.0,False,0.01,1.0
+1053,1000,0.1,coulomb (rise),,False,0.0,0.8097589359933499
+1053,1000,0.1,healthy distance (all features),477.0,False,0.0,0.9673233582709891
+1053,1000,0.1,"drift-robust distance, window 200",121.0,False,0.01,0.6382294264339152
+1053,1000,0.1,physics matched filter,,False,0.0,0.28139650872817956
+1053,1000,0.1,oracle matched filter (true shape),22.0,False,0.01,1.0
+1053,1000,0.2,coulomb (rise),83.0,False,0.0,0.9999750623441397
+1053,1000,0.2,healthy distance (all features),75.0,False,0.0,1.0
+1053,1000,0.2,"drift-robust distance, window 200",44.0,False,0.01,0.6629010806317539
+1053,1000,0.2,physics matched filter,85.0,False,0.0,0.9668661679135495
+1053,1000,0.2,oracle matched filter (true shape),14.0,False,0.01,1.0
+1053,1200,0.01,coulomb (rise),,False,0.0,0.013216666666666666
+1053,1200,0.01,healthy distance (all features),,True,0.0,0.9862666666666666
+1053,1200,0.01,"drift-robust distance, window 200",387.0,False,0.01,0.48073333333333335
+1053,1200,0.01,physics matched filter,,False,0.0,0.00019166666666666667
+1053,1200,0.01,oracle matched filter (true shape),,False,0.01,0.39574166666666666
+1053,1200,0.02,coulomb (rise),,False,0.0,0.024
+1053,1200,0.02,healthy distance (all features),,True,0.0,0.97815
+1053,1200,0.02,"drift-robust distance, window 200",387.0,False,0.01,0.47754166666666664
+1053,1200,0.02,physics matched filter,,False,0.0,0.000375
+1053,1200,0.02,oracle matched filter (true shape),161.0,False,0.01,0.75675
+1053,1200,0.05,coulomb (rise),,False,0.0,0.11720833333333333
+1053,1200,0.05,healthy distance (all features),,True,0.0,0.9531666666666667
+1053,1200,0.05,"drift-robust distance, window 200",387.0,False,0.01,0.5122916666666667
+1053,1200,0.05,physics matched filter,,False,0.0,0.0032083333333333334
+1053,1200,0.05,oracle matched filter (true shape),59.0,False,0.01,0.9999666666666667
+1053,1200,0.1,coulomb (rise),,False,0.0,0.6731083333333333
+1053,1200,0.1,healthy distance (all features),,True,0.0,0.9847083333333333
+1053,1200,0.1,"drift-robust distance, window 200",96.0,False,0.01,0.57585
+1053,1200,0.1,physics matched filter,,False,0.0,0.068025
+1053,1200,0.1,oracle matched filter (true shape),24.0,False,0.01,1.0
+1053,1200,0.2,coulomb (rise),82.0,False,0.0,0.9997166666666667
+1053,1200,0.2,healthy distance (all features),,True,0.0,1.0
+1053,1200,0.2,"drift-robust distance, window 200",38.0,False,0.01,0.606975
+1053,1200,0.2,physics matched filter,99.0,False,0.0,0.850925
+1053,1200,0.2,oracle matched filter (true shape),13.0,False,0.01,1.0
+1100,800,0.01,coulomb (rise),,False,0.0033333333333333335,0.1816043225270158
+1100,800,0.01,healthy distance (all features),,False,0.0033333333333333335,0.6730590191188695
+1100,800,0.01,"drift-robust distance, window 200",,True,0.03666666666666667,0.49688279301745636
+1100,800,0.01,physics matched filter,,False,0.02666666666666667,0.439501246882793
+1100,800,0.01,oracle matched filter (true shape),83.0,False,0.03666666666666667,0.7817622610141314
+1100,800,0.02,coulomb (rise),,False,0.0033333333333333335,0.2751704073150457
+1100,800,0.02,healthy distance (all features),,False,0.0033333333333333335,0.6147464671654198
+1100,800,0.02,"drift-robust distance, window 200",,True,0.03666666666666667,0.4831088944305902
+1100,800,0.02,physics matched filter,,False,0.02666666666666667,0.7796342477140482
+1100,800,0.02,oracle matched filter (true shape),42.0,False,0.03666666666666667,0.955619285120532
+1100,800,0.05,coulomb (rise),,False,0.0033333333333333335,0.6334829592684954
+1100,800,0.05,healthy distance (all features),,False,0.0033333333333333335,0.543474646716542
+1100,800,0.05,"drift-robust distance, window 200",,True,0.03666666666666667,0.4628262676641729
+1100,800,0.05,physics matched filter,31.0,False,0.02666666666666667,0.9950540315876975
+1100,800,0.05,oracle matched filter (true shape),22.0,False,0.03666666666666667,1.0
+1100,800,0.1,coulomb (rise),,False,0.0033333333333333335,0.9219700748129676
+1100,800,0.1,healthy distance (all features),,False,0.0033333333333333335,0.8096342477140482
+1100,800,0.1,"drift-robust distance, window 200",,True,0.03666666666666667,0.494713216957606
+1100,800,0.1,physics matched filter,22.0,False,0.02666666666666667,1.0
+1100,800,0.1,oracle matched filter (true shape),6.0,False,0.03666666666666667,1.0
+1100,800,0.2,coulomb (rise),59.0,False,0.0033333333333333335,0.9997423108894431
+1100,800,0.2,healthy distance (all features),59.0,False,0.0033333333333333335,0.99975893599335
+1100,800,0.2,"drift-robust distance, window 200",,True,0.03666666666666667,0.5459268495428097
+1100,800,0.2,physics matched filter,7.0,False,0.02666666666666667,1.0
+1100,800,0.2,oracle matched filter (true shape),6.0,False,0.03666666666666667,1.0
+1100,1000,0.01,coulomb (rise),,False,0.0033333333333333335,0.11920833333333333
+1100,1000,0.01,healthy distance (all features),,False,0.0033333333333333335,0.7769583333333333
+1100,1000,0.01,"drift-robust distance, window 200",,True,0.03666666666666667,0.49535833333333334
+1100,1000,0.01,physics matched filter,,False,0.02666666666666667,0.274075
+1100,1000,0.01,oracle matched filter (true shape),112.0,False,0.03666666666666667,0.66705
+1100,1000,0.02,coulomb (rise),,False,0.0033333333333333335,0.174425
+1100,1000,0.02,healthy distance (all features),,False,0.0033333333333333335,0.72385
+1100,1000,0.02,"drift-robust distance, window 200",,True,0.03666666666666667,0.5046
+1100,1000,0.02,physics matched filter,,False,0.02666666666666667,0.566425
+1100,1000,0.02,oracle matched filter (true shape),91.0,False,0.03666666666666667,0.916475
+1100,1000,0.05,coulomb (rise),,False,0.0033333333333333335,0.4343416666666667
+1100,1000,0.05,healthy distance (all features),,False,0.0033333333333333335,0.60745
+1100,1000,0.05,"drift-robust distance, window 200",,True,0.03666666666666667,0.5425916666666667
+1100,1000,0.05,physics matched filter,78.0,False,0.02666666666666667,0.9836083333333333
+1100,1000,0.05,oracle matched filter (true shape),40.0,False,0.03666666666666667,0.9999916666666666
+1100,1000,0.1,coulomb (rise),,False,0.0033333333333333335,0.8436583333333333
+1100,1000,0.1,healthy distance (all features),,False,0.0033333333333333335,0.7201916666666667
+1100,1000,0.1,"drift-robust distance, window 200",,True,0.03666666666666667,0.5851166666666666
+1100,1000,0.1,physics matched filter,40.0,False,0.02666666666666667,1.0
+1100,1000,0.1,oracle matched filter (true shape),19.0,False,0.03666666666666667,1.0
+1100,1000,0.2,coulomb (rise),85.0,False,0.0033333333333333335,0.9978666666666667
+1100,1000,0.2,healthy distance (all features),85.0,False,0.0033333333333333335,0.9935
+1100,1000,0.2,"drift-robust distance, window 200",,True,0.03666666666666667,0.621875
+1100,1000,0.2,physics matched filter,21.0,False,0.02666666666666667,1.0
+1100,1000,0.2,oracle matched filter (true shape),11.0,False,0.03666666666666667,1.0
+1100,1200,0.01,coulomb (rise),,False,0.0033333333333333335,0.07784166666666667
+1100,1200,0.01,healthy distance (all features),,False,0.0033333333333333335,0.853025
+1100,1200,0.01,"drift-robust distance, window 200",,True,0.03666666666666667,0.45203333333333334
+1100,1200,0.01,physics matched filter,,False,0.02666666666666667,0.1364
+1100,1200,0.01,oracle matched filter (true shape),,False,0.03666666666666667,0.6143333333333333
+1100,1200,0.02,coulomb (rise),,False,0.0033333333333333335,0.11491666666666667
+1100,1200,0.02,healthy distance (all features),,False,0.0033333333333333335,0.809375
+1100,1200,0.02,"drift-robust distance, window 200",,True,0.03666666666666667,0.4369
+1100,1200,0.02,physics matched filter,,False,0.02666666666666667,0.4299
+1100,1200,0.02,oracle matched filter (true shape),82.0,False,0.03666666666666667,0.90215
+1100,1200,0.05,coulomb (rise),,False,0.0033333333333333335,0.358425
+1100,1200,0.05,healthy distance (all features),,False,0.0033333333333333335,0.6631
+1100,1200,0.05,"drift-robust distance, window 200",,True,0.03666666666666667,0.423175
+1100,1200,0.05,physics matched filter,76.0,False,0.02666666666666667,0.9772833333333333
+1100,1200,0.05,oracle matched filter (true shape),31.0,False,0.03666666666666667,0.9999916666666666
+1100,1200,0.1,coulomb (rise),,False,0.0033333333333333335,0.818225
+1100,1200,0.1,healthy distance (all features),,False,0.0033333333333333335,0.6575
+1100,1200,0.1,"drift-robust distance, window 200",,True,0.03666666666666667,0.4674
+1100,1200,0.1,physics matched filter,37.0,False,0.02666666666666667,1.0
+1100,1200,0.1,oracle matched filter (true shape),17.0,False,0.03666666666666667,1.0
+1100,1200,0.2,coulomb (rise),94.0,False,0.0033333333333333335,0.9974
+1100,1200,0.2,healthy distance (all features),95.0,False,0.0033333333333333335,0.9902916666666667
+1100,1200,0.2,"drift-robust distance, window 200",,True,0.03666666666666667,0.5278166666666667
+1100,1200,0.2,physics matched filter,18.0,False,0.02666666666666667,1.0
+1100,1200,0.2,oracle matched filter (true shape),9.0,False,0.03666666666666667,1.0
+1101,800,0.01,coulomb (rise),,False,0.0,0.14377389858686618
+1101,800,0.01,healthy distance (all features),,False,0.006666666666666667,0.7957024106400665
+1101,800,0.01,"drift-robust distance, window 200",,False,0.03666666666666667,0.527265170407315
+1101,800,0.01,physics matched filter,,False,0.01,0.6017622610141313
+1101,800,0.01,oracle matched filter (true shape),3.0,False,0.09,0.8741645885286783
+1101,800,0.02,coulomb (rise),,False,0.0,0.22902743142144638
+1101,800,0.02,healthy distance (all features),,False,0.006666666666666667,0.7452369077306733
+1101,800,0.02,"drift-robust distance, window 200",,False,0.03666666666666667,0.5117871986699917
+1101,800,0.02,physics matched filter,80.0,False,0.01,0.9242809642560266
+1101,800,0.02,oracle matched filter (true shape),3.0,False,0.09,0.9918703241895261
+1101,800,0.05,coulomb (rise),,False,0.0,0.6104322527015794
+1101,800,0.05,healthy distance (all features),,False,0.006666666666666667,0.6123607647547797
+1101,800,0.05,"drift-robust distance, window 200",,False,0.03666666666666667,0.48236076475477974
+1101,800,0.05,physics matched filter,26.0,False,0.01,0.9999833748960931
+1101,800,0.05,oracle matched filter (true shape),3.0,False,0.09,1.0
+1101,800,0.1,coulomb (rise),,False,0.0,0.9380798004987532
+1101,800,0.1,healthy distance (all features),,False,0.006666666666666667,0.7826184538653367
+1101,800,0.1,"drift-robust distance, window 200",,False,0.03666666666666667,0.5087198669991687
+1101,800,0.1,physics matched filter,6.0,False,0.01,1.0
+1101,800,0.1,oracle matched filter (true shape),3.0,False,0.09,1.0
+1101,800,0.2,coulomb (rise),59.0,False,0.0,0.9999667497921862
+1101,800,0.2,healthy distance (all features),58.0,False,0.006666666666666667,0.9977057356608479
+1101,800,0.2,"drift-robust distance, window 200",30.0,False,0.03666666666666667,0.562236076475478
+1101,800,0.2,physics matched filter,5.0,False,0.01,1.0
+1101,800,0.2,oracle matched filter (true shape),1.0,False,0.09,1.0
+1101,1000,0.01,coulomb (rise),,False,0.0,0.0871
+1101,1000,0.01,healthy distance (all features),,False,0.006666666666666667,0.8783583333333334
+1101,1000,0.01,"drift-robust distance, window 200",,False,0.03666666666666667,0.5389
+1101,1000,0.01,physics matched filter,,False,0.01,0.3616333333333333
+1101,1000,0.01,oracle matched filter (true shape),,True,0.09,0.7827166666666666
+1101,1000,0.02,coulomb (rise),,False,0.0,0.139475
+1101,1000,0.02,healthy distance (all features),,False,0.006666666666666667,0.8430583333333334
+1101,1000,0.02,"drift-robust distance, window 200",,False,0.03666666666666667,0.5518416666666667
+1101,1000,0.02,physics matched filter,93.0,False,0.01,0.7551
+1101,1000,0.02,oracle matched filter (true shape),,True,0.09,0.96825
+1101,1000,0.05,coulomb (rise),,False,0.0,0.399675
+1101,1000,0.05,healthy distance (all features),,False,0.006666666666666667,0.7278166666666667
+1101,1000,0.05,"drift-robust distance, window 200",,False,0.03666666666666667,0.5954916666666666
+1101,1000,0.05,physics matched filter,53.0,False,0.01,0.9997166666666667
+1101,1000,0.05,oracle matched filter (true shape),,True,0.09,1.0
+1101,1000,0.1,coulomb (rise),,False,0.0,0.8230833333333333
+1101,1000,0.1,healthy distance (all features),,False,0.006666666666666667,0.7275333333333334
+1101,1000,0.1,"drift-robust distance, window 200",94.0,False,0.03666666666666667,0.6402166666666667
+1101,1000,0.1,physics matched filter,26.0,False,0.01,1.0
+1101,1000,0.1,oracle matched filter (true shape),,True,0.09,1.0
+1101,1000,0.2,coulomb (rise),84.0,False,0.0,0.9984833333333333
+1101,1000,0.2,healthy distance (all features),93.0,False,0.006666666666666667,0.9816333333333334
+1101,1000,0.2,"drift-robust distance, window 200",59.0,False,0.03666666666666667,0.6700083333333333
+1101,1000,0.2,physics matched filter,11.0,False,0.01,1.0
+1101,1000,0.2,oracle matched filter (true shape),,True,0.09,1.0
+1101,1200,0.01,coulomb (rise),,False,0.0,0.030508333333333332
+1101,1200,0.01,healthy distance (all features),,False,0.006666666666666667,0.948025
+1101,1200,0.01,"drift-robust distance, window 200",,False,0.03666666666666667,0.497725
+1101,1200,0.01,physics matched filter,,False,0.01,0.18134166666666668
+1101,1200,0.01,oracle matched filter (true shape),,True,0.09,0.7733833333333333
+1101,1200,0.02,coulomb (rise),,False,0.0,0.055683333333333335
+1101,1200,0.02,healthy distance (all features),,False,0.006666666666666667,0.9276416666666667
+1101,1200,0.02,"drift-robust distance, window 200",,False,0.03666666666666667,0.47931666666666667
+1101,1200,0.02,physics matched filter,,False,0.01,0.64395
+1101,1200,0.02,oracle matched filter (true shape),,True,0.09,0.96595
+1101,1200,0.05,coulomb (rise),,False,0.0,0.2608916666666667
+1101,1200,0.05,healthy distance (all features),,False,0.006666666666666667,0.8314666666666667
+1101,1200,0.05,"drift-robust distance, window 200",,False,0.03666666666666667,0.45269166666666666
+1101,1200,0.05,physics matched filter,47.0,False,0.01,0.9995583333333333
+1101,1200,0.05,oracle matched filter (true shape),,True,0.09,1.0
+1101,1200,0.1,coulomb (rise),,False,0.0,0.7733416666666667
+1101,1200,0.1,healthy distance (all features),,False,0.006666666666666667,0.6842833333333334
+1101,1200,0.1,"drift-robust distance, window 200",,False,0.03666666666666667,0.49241666666666667
+1101,1200,0.1,physics matched filter,25.0,False,0.01,1.0
+1101,1200,0.1,oracle matched filter (true shape),,True,0.09,1.0
+1101,1200,0.2,coulomb (rise),83.0,False,0.0,0.9982833333333333
+1101,1200,0.2,healthy distance (all features),102.0,False,0.006666666666666667,0.9706916666666666
+1101,1200,0.2,"drift-robust distance, window 200",59.0,False,0.03666666666666667,0.5569583333333333
+1101,1200,0.2,physics matched filter,14.0,False,0.01,1.0
+1101,1200,0.2,oracle matched filter (true shape),,True,0.09,1.0
+1102,800,0.01,coulomb (rise),,False,0.0,0.1734081463009144
+1102,800,0.01,healthy distance (all features),,False,0.016666666666666666,0.7559185369908562
+1102,800,0.01,"drift-robust distance, window 200",,False,0.023333333333333334,0.49699916874480465
+1102,800,0.01,physics matched filter,,False,0.006666666666666667,0.17235245220282627
+1102,800,0.01,oracle matched filter (true shape),,True,0.21,0.9331504571903574
+1102,800,0.02,coulomb (rise),,False,0.0,0.2511886949293433
+1102,800,0.02,healthy distance (all features),,False,0.016666666666666666,0.6989692435577722
+1102,800,0.02,"drift-robust distance, window 200",,False,0.023333333333333334,0.4803906899418121
+1102,800,0.02,physics matched filter,,False,0.006666666666666667,0.337356608478803
+1102,800,0.02,oracle matched filter (true shape),,True,0.21,0.9899002493765586
+1102,800,0.05,coulomb (rise),,False,0.0,0.5745552784704905
+1102,800,0.05,healthy distance (all features),,False,0.016666666666666666,0.5531421446384039
+1102,800,0.05,"drift-robust distance, window 200",,False,0.023333333333333334,0.4488944305901912
+1102,800,0.05,physics matched filter,,False,0.006666666666666667,0.8318370739817124
+1102,800,0.05,oracle matched filter (true shape),,True,0.21,1.0
+1102,800,0.1,coulomb (rise),,False,0.0,0.9085536159600998
+1102,800,0.1,healthy distance (all features),,False,0.016666666666666666,0.7959185369908562
+1102,800,0.1,"drift-robust distance, window 200",,False,0.023333333333333334,0.4801828761429759
+1102,800,0.1,physics matched filter,58.0,False,0.006666666666666667,0.9955029093931838
+1102,800,0.1,oracle matched filter (true shape),,True,0.21,1.0
+1102,800,0.2,coulomb (rise),61.0,False,0.0,0.999592684954281
+1102,800,0.2,healthy distance (all features),59.0,False,0.016666666666666666,0.9963424771404821
+1102,800,0.2,"drift-robust distance, window 200",59.0,False,0.023333333333333334,0.539908561928512
+1102,800,0.2,physics matched filter,31.0,False,0.006666666666666667,1.0
+1102,800,0.2,oracle matched filter (true shape),,True,0.21,1.0
+1102,1000,0.01,coulomb (rise),,False,0.0,0.11603333333333334
+1102,1000,0.01,healthy distance (all features),,False,0.016666666666666666,0.8403333333333334
+1102,1000,0.01,"drift-robust distance, window 200",,False,0.023333333333333334,0.48683333333333334
+1102,1000,0.01,physics matched filter,,False,0.006666666666666667,0.092475
+1102,1000,0.01,oracle matched filter (true shape),,True,0.21,0.9016166666666666
+1102,1000,0.02,coulomb (rise),,False,0.0,0.16694166666666665
+1102,1000,0.02,healthy distance (all features),,False,0.016666666666666666,0.79825
+1102,1000,0.02,"drift-robust distance, window 200",,False,0.023333333333333334,0.49638333333333334
+1102,1000,0.02,physics matched filter,,False,0.006666666666666667,0.17811666666666667
+1102,1000,0.02,oracle matched filter (true shape),,True,0.21,0.9839666666666667
+1102,1000,0.05,coulomb (rise),,False,0.0,0.405325
+1102,1000,0.05,healthy distance (all features),,False,0.016666666666666666,0.6624916666666667
+1102,1000,0.05,"drift-robust distance, window 200",,False,0.023333333333333334,0.5340833333333334
+1102,1000,0.05,physics matched filter,,False,0.006666666666666667,0.6071
+1102,1000,0.05,oracle matched filter (true shape),,True,0.21,1.0
+1102,1000,0.1,coulomb (rise),,False,0.0,0.8007583333333333
+1102,1000,0.1,healthy distance (all features),,False,0.016666666666666666,0.7113
+1102,1000,0.1,"drift-robust distance, window 200",117.0,False,0.023333333333333334,0.5806583333333334
+1102,1000,0.1,physics matched filter,93.0,False,0.006666666666666667,0.9796166666666667
+1102,1000,0.1,oracle matched filter (true shape),,True,0.21,1.0
+1102,1000,0.2,coulomb (rise),92.0,False,0.0,0.9949083333333333
+1102,1000,0.2,healthy distance (all features),93.0,False,0.016666666666666666,0.9831916666666667
+1102,1000,0.2,"drift-robust distance, window 200",73.0,False,0.023333333333333334,0.6167
+1102,1000,0.2,physics matched filter,51.0,False,0.006666666666666667,1.0
+1102,1000,0.2,oracle matched filter (true shape),,True,0.21,1.0
+1102,1200,0.01,coulomb (rise),,False,0.0,0.082325
+1102,1200,0.01,healthy distance (all features),,False,0.016666666666666666,0.9110083333333333
+1102,1200,0.01,"drift-robust distance, window 200",,False,0.023333333333333334,0.4549416666666667
+1102,1200,0.01,physics matched filter,,False,0.006666666666666667,0.013608333333333333
+1102,1200,0.01,oracle matched filter (true shape),,True,0.21,0.88655
+1102,1200,0.02,coulomb (rise),,False,0.0,0.123375
+1102,1200,0.02,healthy distance (all features),,False,0.016666666666666666,0.8806916666666667
+1102,1200,0.02,"drift-robust distance, window 200",,False,0.023333333333333334,0.43788333333333335
+1102,1200,0.02,physics matched filter,,False,0.006666666666666667,0.030408333333333332
+1102,1200,0.02,oracle matched filter (true shape),,True,0.21,0.9815333333333334
+1102,1200,0.05,coulomb (rise),,False,0.0,0.3521416666666667
+1102,1200,0.05,healthy distance (all features),,False,0.016666666666666666,0.7571416666666667
+1102,1200,0.05,"drift-robust distance, window 200",,False,0.023333333333333334,0.426725
+1102,1200,0.05,physics matched filter,,False,0.006666666666666667,0.3746333333333333
+1102,1200,0.05,oracle matched filter (true shape),,True,0.21,1.0
+1102,1200,0.1,coulomb (rise),,False,0.0,0.7687166666666667
+1102,1200,0.1,healthy distance (all features),,False,0.016666666666666666,0.6552916666666667
+1102,1200,0.1,"drift-robust distance, window 200",,False,0.023333333333333334,0.48828333333333335
+1102,1200,0.1,physics matched filter,96.0,False,0.006666666666666667,0.9608333333333333
+1102,1200,0.1,oracle matched filter (true shape),,True,0.21,1.0
+1102,1200,0.2,coulomb (rise),83.0,False,0.0,0.9941833333333333
+1102,1200,0.2,healthy distance (all features),101.0,False,0.016666666666666666,0.9743083333333333
+1102,1200,0.2,"drift-robust distance, window 200",71.0,False,0.023333333333333334,0.562
+1102,1200,0.2,physics matched filter,51.0,False,0.006666666666666667,1.0
+1102,1200,0.2,oracle matched filter (true shape),,True,0.21,1.0
+1103,800,0.01,coulomb (rise),,False,0.0,0.1843973399833749
+1103,800,0.01,healthy distance (all features),,False,0.0033333333333333335,0.7742892768079801
+1103,800,0.01,"drift-robust distance, window 200",,False,0.006666666666666667,0.5207231920199501
+1103,800,0.01,physics matched filter,81.0,False,0.02,0.8400166251039068
+1103,800,0.01,oracle matched filter (true shape),6.0,False,0.09333333333333334,0.9825353283458022
+1103,800,0.02,coulomb (rise),,False,0.0,0.27004156275976726
+1103,800,0.02,healthy distance (all features),,False,0.0033333333333333335,0.6883208645054032
+1103,800,0.02,"drift-robust distance, window 200",,False,0.006666666666666667,0.4989110556940981
+1103,800,0.02,physics matched filter,31.0,False,0.02,0.9895511221945137
+1103,800,0.02,oracle matched filter (true shape),6.0,False,0.09333333333333334,1.0
+1103,800,0.05,coulomb (rise),,False,0.0,0.6106068162926018
+1103,800,0.05,healthy distance (all features),,False,0.0033333333333333335,0.4945802161263508
+1103,800,0.05,"drift-robust distance, window 200",,False,0.006666666666666667,0.4613216957605985
+1103,800,0.05,physics matched filter,19.0,False,0.02,1.0
+1103,800,0.05,oracle matched filter (true shape),6.0,False,0.09333333333333334,1.0
+1103,800,0.1,coulomb (rise),,False,0.0,0.9287946799667498
+1103,800,0.1,healthy distance (all features),172.0,False,0.0033333333333333335,0.8931172069825436
+1103,800,0.1,"drift-robust distance, window 200",,False,0.006666666666666667,0.5158021612635079
+1103,800,0.1,physics matched filter,6.0,False,0.02,1.0
+1103,800,0.1,oracle matched filter (true shape),2.0,False,0.09333333333333334,1.0
+1103,800,0.2,coulomb (rise),56.0,False,0.0,0.9999916874480466
+1103,800,0.2,healthy distance (all features),54.0,False,0.0033333333333333335,1.0
+1103,800,0.2,"drift-robust distance, window 200",31.0,False,0.006666666666666667,0.5688861180382377
+1103,800,0.2,physics matched filter,6.0,False,0.02,1.0
+1103,800,0.2,oracle matched filter (true shape),1.0,False,0.09333333333333334,1.0
+1103,1000,0.01,coulomb (rise),,False,0.0,0.126375
+1103,1000,0.01,healthy distance (all features),,False,0.0033333333333333335,0.854125
+1103,1000,0.01,"drift-robust distance, window 200",,False,0.006666666666666667,0.514025
+1103,1000,0.01,physics matched filter,117.0,False,0.02,0.6351083333333334
+1103,1000,0.01,oracle matched filter (true shape),,True,0.09333333333333334,0.9723
+1103,1000,0.02,coulomb (rise),,False,0.0,0.1868
+1103,1000,0.02,healthy distance (all features),,False,0.0033333333333333335,0.792825
+1103,1000,0.02,"drift-robust distance, window 200",,False,0.006666666666666667,0.5259583333333333
+1103,1000,0.02,physics matched filter,92.0,False,0.02,0.9662916666666667
+1103,1000,0.02,oracle matched filter (true shape),,True,0.09333333333333334,0.9998666666666667
+1103,1000,0.05,coulomb (rise),,False,0.0,0.45950833333333335
+1103,1000,0.05,healthy distance (all features),,False,0.0033333333333333335,0.6048666666666667
+1103,1000,0.05,"drift-robust distance, window 200",,False,0.006666666666666667,0.569825
+1103,1000,0.05,physics matched filter,40.0,False,0.02,1.0
+1103,1000,0.05,oracle matched filter (true shape),,True,0.09333333333333334,1.0
+1103,1000,0.1,coulomb (rise),,False,0.0,0.842825
+1103,1000,0.1,healthy distance (all features),,False,0.0033333333333333335,0.809225
+1103,1000,0.1,"drift-robust distance, window 200",94.0,False,0.006666666666666667,0.6149333333333333
+1103,1000,0.1,physics matched filter,18.0,False,0.02,1.0
+1103,1000,0.1,oracle matched filter (true shape),,True,0.09333333333333334,1.0
+1103,1000,0.2,coulomb (rise),81.0,False,0.0,0.9981333333333333
+1103,1000,0.2,healthy distance (all features),59.0,False,0.0033333333333333335,0.9999666666666667
+1103,1000,0.2,"drift-robust distance, window 200",56.0,False,0.006666666666666667,0.6415
+1103,1000,0.2,physics matched filter,10.0,False,0.02,1.0
+1103,1000,0.2,oracle matched filter (true shape),,True,0.09333333333333334,1.0
+1103,1200,0.01,coulomb (rise),,False,0.0,0.0685
+1103,1200,0.01,healthy distance (all features),,False,0.0033333333333333335,0.9365416666666667
+1103,1200,0.01,"drift-robust distance, window 200",,False,0.006666666666666667,0.444375
+1103,1200,0.01,physics matched filter,,False,0.02,0.447525
+1103,1200,0.01,oracle matched filter (true shape),,True,0.09333333333333334,0.9708583333333334
+1103,1200,0.02,coulomb (rise),,False,0.0,0.10973333333333334
+1103,1200,0.02,healthy distance (all features),,False,0.0033333333333333335,0.8986666666666666
+1103,1200,0.02,"drift-robust distance, window 200",,False,0.006666666666666667,0.42646666666666666
+1103,1200,0.02,physics matched filter,83.0,False,0.02,0.945825
+1103,1200,0.02,oracle matched filter (true shape),,True,0.09333333333333334,0.9998666666666667
+1103,1200,0.05,coulomb (rise),,False,0.0,0.36495
+1103,1200,0.05,healthy distance (all features),,False,0.0033333333333333335,0.7024833333333333
+1103,1200,0.05,"drift-robust distance, window 200",,False,0.006666666666666667,0.4281916666666667
+1103,1200,0.05,physics matched filter,35.0,False,0.02,1.0
+1103,1200,0.05,oracle matched filter (true shape),,True,0.09333333333333334,1.0
+1103,1200,0.1,coulomb (rise),,False,0.0,0.80125
+1103,1200,0.1,healthy distance (all features),,False,0.0033333333333333335,0.7152833333333334
+1103,1200,0.1,"drift-robust distance, window 200",,False,0.006666666666666667,0.49185833333333334
+1103,1200,0.1,physics matched filter,18.0,False,0.02,1.0
+1103,1200,0.1,oracle matched filter (true shape),,True,0.09333333333333334,1.0
+1103,1200,0.2,coulomb (rise),83.0,False,0.0,0.9978916666666666
+1103,1200,0.2,healthy distance (all features),75.0,False,0.0033333333333333335,0.9997916666666666
+1103,1200,0.2,"drift-robust distance, window 200",56.0,False,0.006666666666666667,0.5504083333333334
+1103,1200,0.2,physics matched filter,9.0,False,0.02,1.0
+1103,1200,0.2,oracle matched filter (true shape),,True,0.09333333333333334,1.0
